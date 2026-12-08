@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "title": "2026 FranchisorMap FDD & SBA Index: US Franchise Disclosure Document and SBA 7(a)/504 Loan Dataset",
+    "upload_type": "dataset",
+    "publication_date": "2026-12-07",
+    "creators": [
+      {
+        "name": "Weiskopf, Amos",
+        "affiliation": "FranchisorMap (franchisormap.com)"
+      }
+    ],
+    "description": "Structured public-record dataset covering 1,989 US franchise systems, 4,280 official state Franchise Disclosure Documents (2022 to 2026), and 35,217 matched federal SBA 7(a) and 504 loans. Includes full brand ledger plus 5 companion study tables: auditor going-concern warnings (22 brands), state fee-escrow/deferral/bond orders (318 brands), Item 20 opening-target hit rates (758 repeat filers), SBA loan charge-off cohorts (512 brands with 10+ loans), and private equity / multi-brand rollups (15 platforms). Zero personal franchisee PII. Canonical live site: https://franchisormap.com/studies",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "franchising",
+      "Franchise Disclosure Document",
+      "FDD",
+      "SBA 7(a)",
+      "SBA 504",
+      "small business lending",
+      "private equity",
+      "United States"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://franchisormap.com/studies",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://franchisormap.com/methodology",
+        "relation": "isDocumentedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}
