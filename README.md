@@ -42,3 +42,12 @@ Compiled strictly from official US state franchise registries and public federal
 - Home & Commercial Services Under $250K: https://franchisormap.com/rankings/home-services-under-250k
 - Fitness & Wellness Under $500K: https://franchisormap.com/rankings/fitness-under-500k
 - Item 19 Disclosed Under $250K: https://franchisormap.com/rankings/item-19-under-250k
+
+## Public APIs, SQL Sandbox & Remote MCP Server
+
+- **Remote MCP Server (Streamable HTTP, zero auth):** `https://franchisormap.com/mcp` (6 read-only tools covering FDD brand search, SBA lender bankability, Item 8 rebates, and 5D ZIP territory fit)
+- **Public Read-Only SQL Sandbox:** https://franchisormap.com/sql
+- **Zero-Retention FDD PDF X-Ray:** https://franchisormap.com/xray
+- **SBA Franchise Bankability Screener (870 certified brands):** https://franchisormap.com/sba-bankability
+- **JSON & Markdown Brand Dossiers (CORS `*`):** `https://franchisormap.com/brand/{slug}.json` and `https://franchisormap.com/brand/{slug}.md`
+- **Zenodo Academic Archive (`v2026.12.2`):** https://doi.org/10.5281/zenodo.25311210
