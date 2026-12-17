@@ -59,3 +59,9 @@ Compiled strictly from official US state franchise registries and public federal
 - **Zenodo Permanent DOI (v2026.12.2):** https://doi.org/10.5281/zenodo.25311210
 - **Wikidata Entity:** https://www.wikidata.org/wiki/Q142572672
 - **Crunchbase Profile:** https://www.crunchbase.com/organization/franchisormap
+
+## Interactive SBA Franchise Default Calculator & Embed API
+
+- **SBA Franchise Loan Default & Risk Calculator:** https://franchisormap.com/tools/sba-default-calculator/
+- **Zero-JS Standalone Iframe Embed (`frame-ancestors *`):** https://franchisormap.com/embed/tools/sba-default-calculator
+- **Open Calculator JSON Feed (CC BY 4.0):** https://franchisormap.com/api/v1/tools/sba-default-calculator.json
