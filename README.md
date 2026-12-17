@@ -54,7 +54,7 @@ Compiled strictly from official US state franchise registries and public federal
 
 ## Mirrors & Entity Links
 
-- **Hugging Face Dataset (CC BY 4.0):** https://huggingface.co/datasets/amoswskpf/us-franchise-fdd-sba-2026
+- **Hugging Face Dataset (CC BY 4.0):** https://huggingface.co/datasets/amoswskpf/us-franchise-fdd-sba-dataset
 - **Kaggle Dataset (Version 2):** https://www.kaggle.com/datasets/weiskopf/2026-us-franchise-fdd-and-sba-loan-dataset
 - **Zenodo Permanent DOI (v2026.12.2):** https://doi.org/10.5281/zenodo.25311210
 - **Wikidata Entity:** https://www.wikidata.org/wiki/Q142572672
