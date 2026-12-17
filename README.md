@@ -65,3 +65,4 @@ Compiled strictly from official US state franchise registries and public federal
 - **SBA Franchise Loan Default & Risk Calculator:** https://franchisormap.com/tools/sba-default-calculator/
 - **Zero-JS Standalone Iframe Embed (`frame-ancestors *`):** https://franchisormap.com/embed/tools/sba-default-calculator
 - **Open Calculator JSON Feed (CC BY 4.0):** https://franchisormap.com/api/v1/tools/sba-default-calculator.json
+- **Buyer FDD Pass, Lender Pro & PE Data Feed:** https://franchisormap.com/pricing
