@@ -28,3 +28,17 @@ Zero personal franchisee contact data (names, phone numbers, emails, or street a
 Please cite as: **Weiskopf, A. (2026). 2026 FranchisorMap FDD & SBA Index: US Franchise Disclosure Document & SBA Loan Dataset. FranchisorMap (https://franchisormap.com).**
 
 Compiled strictly from official US state franchise registries and public federal SBA FOIA datasets. Editorial Risk Scores are opinions derived from disclosed filings, not legal, tax, or financial advice. Item 19 disclosures are historical figures, not earnings projections. FranchisorMap is not a franchise broker, seller, or lender.
+
+## December 2026 Study Additions
+
+- `sba_bank_lending_2026.csv` - SBA 7(a) & 504 Franchise Bank Lending League Table across 1,751 US banks and 35,217 loans ($21.05B gross approvals, top 10 banks hold 36.3%): https://franchisormap.com/studies/sba-bank-lending-2026
+- `item_8_supply_chain_2026.csv` - FDD Item 8 Supply-Chain Revenue & Vendor Rebate Study across 726 filings (323 brands with quantified supply-chain revenue share alongside headline Item 6 royalties): https://franchisormap.com/studies/item-8-supply-chain-2026
+
+## Commercial Buyer & Lender Ranking Hubs
+
+- SBA Franchise Directory Certified Brands (870 systems): https://franchisormap.com/rankings/sba-directory-certified
+- Zero SBA Loan Charge-Off Brands (159 systems with 10+ loans): https://franchisormap.com/rankings/zero-sba-charge-offs
+- Food & Beverage Under $250K: https://franchisormap.com/rankings/food-under-250k
+- Home & Commercial Services Under $250K: https://franchisormap.com/rankings/home-services-under-250k
+- Fitness & Wellness Under $500K: https://franchisormap.com/rankings/fitness-under-500k
+- Item 19 Disclosed Under $250K: https://franchisormap.com/rankings/item-19-under-250k
