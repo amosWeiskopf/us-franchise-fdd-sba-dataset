@@ -51,3 +51,11 @@ Compiled strictly from official US state franchise registries and public federal
 - **SBA Franchise Bankability Screener (870 certified brands):** https://franchisormap.com/sba-bankability
 - **JSON & Markdown Brand Dossiers (CORS `*`):** `https://franchisormap.com/brand/{slug}.json` and `https://franchisormap.com/brand/{slug}.md`
 - **Zenodo Academic Archive (`v2026.12.2`):** https://doi.org/10.5281/zenodo.25311210
+
+## Mirrors & Entity Links
+
+- **Hugging Face Dataset (CC BY 4.0):** https://huggingface.co/datasets/amoswskpf/us-franchise-fdd-sba-2026
+- **Kaggle Dataset (Version 2):** https://www.kaggle.com/datasets/weiskopf/2026-us-franchise-fdd-and-sba-loan-dataset
+- **Zenodo Permanent DOI (v2026.12.2):** https://doi.org/10.5281/zenodo.25311210
+- **Wikidata Entity:** https://www.wikidata.org/wiki/Q142572672
+- **Crunchbase Profile:** https://www.crunchbase.com/organization/franchisormap
