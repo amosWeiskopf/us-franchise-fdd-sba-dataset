@@ -57,12 +57,16 @@ Compiled strictly from official US state franchise registries and public federal
 - **Hugging Face Dataset (CC BY 4.0):** https://huggingface.co/datasets/amoswskpf/us-franchise-fdd-sba-dataset
 - **Kaggle Dataset (Version 2):** https://www.kaggle.com/datasets/weiskopf/2026-us-franchise-fdd-and-sba-loan-dataset
 - **Zenodo Permanent DOI (v2026.12.2):** https://doi.org/10.5281/zenodo.25311210
+- **Figshare Permanent DOI:** https://doi.org/10.6084/m9.figshare.35363914
 - **Wikidata Entity:** https://www.wikidata.org/wiki/Q142572672
 - **Crunchbase Profile:** https://www.crunchbase.com/organization/franchisormap
 
-## Interactive SBA Franchise Default Calculator & Embed API
+## Interactive Tools & Embed APIs
 
+- **Franchise Cost & 5-Year Fee Comparator (2026 11-Sector FDD Study):** https://franchisormap.com/tools/franchise-cost-comparison/
+- **4-Brand Comparator Standalone Iframe Embed (`frame-ancestors *`):** https://franchisormap.com/embed/tools/franchise-cost-comparison
+- **1,989-Brand Cost & Fee Study CSV / JSON (CC BY 4.0):** https://franchisormap.com/tools/franchise-cost-comparison/data.csv and https://franchisormap.com/tools/franchise-cost-comparison/data.json
 - **SBA Franchise Loan Default & Risk Calculator:** https://franchisormap.com/tools/sba-default-calculator/
-- **Zero-JS Standalone Iframe Embed (`frame-ancestors *`):** https://franchisormap.com/embed/tools/sba-default-calculator
+- **SBA Calculator Standalone Iframe Embed (`frame-ancestors *`):** https://franchisormap.com/embed/tools/sba-default-calculator
 - **Open Calculator JSON Feed (CC BY 4.0):** https://franchisormap.com/api/v1/tools/sba-default-calculator.json
 - **Buyer FDD Pass, Lender Pro & PE Data Feed:** https://franchisormap.com/pricing
